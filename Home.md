@@ -30,8 +30,7 @@ If the request has an authentication token it should be presented in the header 
 > > `Code: 200` <br>
 > > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
 * ### Error response
-> > `Code: 403`
-> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+> > None
 
 ***
 ***
@@ -50,8 +49,7 @@ If the request has an authentication token it should be presented in the header 
 > > `Code: 200` <br>
 > > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
 * ### Error response
-> > `Code: 403`
-> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+> > None
 
 ***
 ***
@@ -70,8 +68,7 @@ If the request has an authentication token it should be presented in the header 
 > > `Code: 200` <br>
 > > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
 * ### Error response
-> > `Code: 403`
-> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+> > None
 
 ***
 ***
@@ -90,8 +87,7 @@ If the request has an authentication token it should be presented in the header 
 > > `Code: 200` <br>
 > > `Content: {"Message":"Watches have been retrieved successfully","Data":[{"id": :id,"name": :name,"description": :description,"image": :image,"price": :price } , {"id": :id,"name": :name,"description": :description,"image": :image,"price": :price} ...]}`
 * ### Error response
-> > `Code: 403`
-> > `Content: { "Message" => "Admin's accounts are not allowed" }`
+> > None
 
 ***
 ***
@@ -113,8 +109,5 @@ If the request has an authentication token it should be presented in the header 
 * ### Notes
 > > `in_cart` is the quantity of this watch in the user's cart. `0` means the watch isn't in the cart or the user is not authenticated.
 * ### Error response
-> > `Code: 403`
-> > `Content: { "Message" => "Admin's accounts are not allowed" }`
-<br> **OR** <br>
 > > `Code: 404`
 > > `Content: { "Message" => "Watch not found" }`
