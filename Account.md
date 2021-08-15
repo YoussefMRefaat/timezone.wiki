@@ -15,7 +15,9 @@
 > > `Code: 200` <br>
 > > `Content: { "Message" => "The email is verified successfully", }`
 * ### Error response
-
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
 > > `Code: 401`
 > > `Content: { "Message" => "Invalid or expired token" }`
 <br> **OR** <br>
@@ -41,6 +43,9 @@
 > > `Code: 201` <br>
 > > `Content: { "Message" => "Verification code has been sent to the user's email. It will expire after :x seconds" } `
 * ### Error response
+> > `Code: 401`
+> > `Content: { "Message" => "Unauthenticated" }`
+<br> **OR** <br>
 > > `Code: 409`
 > > `Content: { "Message" => "Email is already verified" }`
 <br> **OR** <br>
